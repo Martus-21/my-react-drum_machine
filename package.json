@@ -1,0 +1,35 @@
+{
+  "name": "drum-machine",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "framer-motion": "^12.23.26",
+    "howler": "^2.2.4",
+    "lucide-react": "^0.562.0",
+    "midi-player-js": "^2.0.16",
+    "next": "16.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "three": "^0.182.0",
+    "tone": "^15.1.22",
+    "wavesurfer.js": "^7.12.1",
+    "zustand": "^5.0.9"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/howler": "^2.2.12",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/webmidi": "^2.1.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
